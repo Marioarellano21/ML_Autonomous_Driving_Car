@@ -304,9 +304,9 @@ ANGULOS_SENSORES = [-135, -90, -45, 0, 45, 90, 135]  # 7 sensores
 
 1. **Editor de imágenes**: GIMP, Photoshop, Paint.NET
 2. **Colores exactos**:
-   - Fondo: RGB(34, 139, 34) - Verde
-   - Pista: RGB(80, 80, 80) - Gris
-   - Salida: RGB(255, 0, 0) - Rojo
+   - Fondo: RGB(34, 139, 34) - Verde (#228b22)
+   - Pista: RGB(80, 80, 80) - Gris (#505050)
+   - Salida: RGB(255, 0, 0) - Rojo (#ff0000)
 3. **Guardar como PNG** en carpeta `images/`
 
 ---
@@ -417,7 +417,6 @@ Has aprendido a:
 ### Recursos Adicionales
 
 - [Documentación NEAT-Python](https://neat-python.readthedocs.io/)
-- [Tutorial Pygame](https://pygame-tutorials.readthedocs.io/)
 - [Artículo original NEAT](http://nn.cs.utexas.edu/downloads/papers/stanley.ec02.pdf)
 
 ---
