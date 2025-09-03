@@ -2,6 +2,9 @@
 
 Un sistema de conducción autónoma que utiliza algoritmos evolutivos NEAT (NeuroEvolution of Augmenting Topologies) para entrenar redes neuronales que aprenden a navegar por pistas de carreras sin supervisión humana.
 
+<img width="1536" height="1024" alt="architecture" src="https://github.com/user-attachments/assets/a063bc7f-25c9-4c34-83bc-e76e2379918e" />
+
+
 ## ✨ Características Principales
 
 - **🧬 Algoritmo NEAT**: Evolución de topologías de redes neuronales aumentadas
